@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Disorder - Barber
+## Category: Disorder
+## Notes: Saves looks at the barber shop and puts them back with a click.
+## Version: 0.1.0
+## SavedVariables: Disorder_BarberDB
+
+Looks.lua
+Panel.lua
